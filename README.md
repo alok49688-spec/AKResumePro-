@@ -16,3 +16,7 @@ The workflow installs Gradle and Android SDK dependencies, then uploads the APK 
 
 ## Privacy
 Resume details are held in app memory while the app is open. The app does not save resume data to a database or send it to a server. The user chooses where to save the exported PDF.
+
+
+## Build troubleshooting
+The Actions workflow uses the Android SDK preinstalled on GitHub-hosted Ubuntu runners and installs API 35/build-tools 35.0.0 before compiling.
